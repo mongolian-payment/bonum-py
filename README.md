@@ -1,6 +1,15 @@
 # mongolian-payment-bonum
 
-Bonum payment SDK for Python (sync + async). Two clients in one package:
+Bonum payment SDK for Python (sync + async) — full Gateway Merchant API plus PSP Apple Pay / Google Pay.
+
+[![PyPI version](https://img.shields.io/pypi/v/mongolian-payment-bonum.svg)](https://pypi.org/project/mongolian-payment-bonum/)
+[![Python versions](https://img.shields.io/pypi/pyversions/mongolian-payment-bonum.svg)](https://pypi.org/project/mongolian-payment-bonum/)
+[![license](https://img.shields.io/pypi/l/mongolian-payment-bonum.svg)](./LICENSE)
+
+> Part of the **[mongolian-payment](https://github.com/mongolian-payment)** SDK suite.
+> Also available for Node.js: **[@mongolian-payment/bonum](https://www.npmjs.com/package/@mongolian-payment/bonum)** ([source](https://github.com/mongolian-payment/bonum-js)).
+
+Two clients in one package:
 
 - **`BonumGatewayClient`** / **`AsyncBonumGatewayClient`** — the full Bonum
   Gateway Merchant API: Bearer-token auth (with auto-refresh), web-payment
