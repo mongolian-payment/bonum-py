@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mongolian-payment-bonum"
-version = "1.0.0"
-description = "Bonum PSP payment gateway SDK for Python"
+version = "1.1.0"
+description = "Bonum payment SDK for Python - Gateway Merchant API (invoices, tokenization, subscriptions, QR) plus PSP Apple Pay / Google Pay"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.8"
